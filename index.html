@@ -3,35 +3,126 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Priyanshu</title>
+<title>Priyanshu Yadav</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mshaugh/nerdfont-webfonts@v3.3.0/build/firacode-nerd-font.css">
 <style>
-body {
-  font-family: "FiraCode Nerd Font", monospace;
-}
+  :root{
+    --bg:#000;
+    --text:#d7dce2;
+    --dim:#7a8593;
+    --accent:#e2984b;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:"FiraCode Nerd Font", ui-monospace, monospace;
+    font-size:16px;
+    line-height:1.7;
+  }
+
+  main{
+    max-width:600px;
+    margin:0 auto;
+    padding:14vh 24px 10vh;
+  }
+
+  h1{
+    font-size:1.8rem;
+    font-weight:700;
+    color:#fff;
+    margin:0 0 8px;
+    letter-spacing:-0.01em;
+  }
+  .tagline{
+    color:var(--dim);
+    font-size:.95rem;
+    margin:0 0 3em;
+  }
+
+  section{margin-bottom:2.4em;}
+  section h2{
+    font-size:.82rem;
+    font-weight:600;
+    color:var(--dim);
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    margin:0 0 .8em;
+  }
+
+  p{margin:0;}
+  ul{list-style:none;margin:0;padding:0;}
+  li{margin:0 0 .5em;}
+  li:last-child{margin-bottom:0;}
+
+  a{
+    color:var(--text);
+    text-decoration:none;
+    background-image:linear-gradient(var(--accent), var(--accent));
+    background-repeat:no-repeat;
+    background-position:0 100%;
+    background-size:0% 1px;
+    transition:background-size .25s ease, color .25s ease;
+    padding-bottom:1px;
+    display:inline-block;
+  }
+  a:hover, a:focus-visible{
+    color:var(--accent);
+    background-size:100% 1px;
+  }
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px;}
+
+  .row{display:flex;gap:.6em;}
+  .row .k{color:var(--dim);min-width:5.4em;}
+
+  @media (max-width:480px){
+    main{padding:9vh 20px 7vh;}
+    h1{font-size:1.5rem;}
+  }
 </style>
 </head>
 <body>
 
-<h1>Priyanshu Yadav</h1>
+<main>
 
-<h2>Who I am</h2>
-<p>First-year B.Tech engineering student. I write code (preferably in JavaScrtipt) .</p>
+  <h1>Priyanshu Yadav</h1>
+  <p class="tagline">a first-year B.Tech engineering student ·</p>
 
-<h2>What I do</h2>
-<ul>
-  <li>Build Discord bots</li>
-  <li>founder of <a href="https://github.com/OpenUwU">OpenUwU</a></li>
-  <li>contribute to open source (maybe)</li>
-</ul>
+  <section>
+    <h2>whoami</h2>
+    <p>I write code, mostly JavaScript. Building Discord bots and small open source tools.</p>
+  </section>
 
-<h2>Contact</h2>
-<ul>
-  <li>GitHub: <a href="https://github.com/bre4d777">github.com/bre4d777</a></li>
-  <li>Discord: bre4d777</li>
-  <li>Instagram: <a href="https://instagram.com/alr.priyanshu">@alr.priyanshu</a></li>
-  <li>Email: priyanshu.uwu.u@gmail.com</li>
-</ul>
+  <section>
+    <h2>what i do</h2>
+    <ul>
+      <li>Build Discord bots</li>
+      <li>Founder of <a href="https://openuwu.github.io" target="_blank" rel="noopener">OpenUwU</a></li>
+      <li>Contribute to open source (maybe)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>contact</h2>
+    <ul>
+      <li class="row"><span class="k">github</span> <a href="https://github.com/bre4d777" target="_blank" rel="noopener">bre4d777</a></li>
+      <li class="row"><span class="k">discord</span> <span>bre4d777</span></li>
+      <li class="row"><span class="k">instagram</span> <a href="https://instagram.com/alr.priyanshu" target="_blank" rel="noopener">@alr.priyanshu</a></li>
+      <li class="row"><span class="k">email</span> <a href="mailto:priyanshu.uwu.u@gmail.com">priyanshu.uwu.u@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>links</h2>
+    <ul>
+      <li><a href="https://openuwu.github.io" target="_blank" rel="noopener">openuwu.github.io</a></li>
+      <li><a href="https://ele1.mintlify.app/" target="_blank" rel="noopener">ele1.mintlify.app</a></li>
+      <li><a href="https://moonmusic.in" target="_blank" rel="noopener">moonmusic.in</a></li>
+    </ul>
+  </section>
+
+</main>
 
 </body>
 </html>
